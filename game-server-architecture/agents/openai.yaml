@@ -1,0 +1,4 @@
+interface:
+  display_name: "Game Server Architecture"
+  short_description: "Plan modular, scalable game server architecture."
+  default_prompt: "Use -server-architecture to design a modular backend for a new multiplayer game."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Qarth UI Builder"
+  short_description: "Build Qarth Unity UI prefabs and scripts from reference images."
+  default_prompt: "Use Qarth UI Builder to create or update a Unity UI prefab from an effect image, panel name, prefab path, and optional UI script path."

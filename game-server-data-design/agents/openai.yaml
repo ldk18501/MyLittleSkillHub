@@ -1,0 +1,4 @@
+interface:
+  display_name: "Game Server Data Design"
+  short_description: "Design persistent, cached, and versioned game data."
+  default_prompt: "Use -server-data-design to design player data, config tables, and migration rules for a game backend."

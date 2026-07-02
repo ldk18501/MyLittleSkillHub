@@ -1,0 +1,4 @@
+interface:
+  display_name: "Aliyun Game Server Deploy"
+  short_description: "Deploy and operate game backends on Alibaba Cloud."
+  default_prompt: "Use -game-server-deploy to plan an Alibaba Cloud deployment for a game server."
